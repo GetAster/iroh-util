@@ -23,8 +23,8 @@ Historical and current tag schemes in this repository:
 |---|---|
 | Upstream base | `v0.7.0` (`1003b74`), the first upstream release with the single-actor `ConnectionPool` (#5, with #12 squashed in) and slot reservation (#18) |
 | Integration branch | `upgrade/iroh-util-v0.7.0` |
-| Tag | `aster-iroh-util-v0.7.1001-p6` (`aster-iroh-util-v0.7.1001-p5` is the previous pin) |
-| Pinned commit | `c287ae35631cac814999f1d6e815dd576e0142f4` |
+| Tag | `aster-iroh-util-v0.7.1001-p7` (`aster-iroh-util-v0.7.1001-p5` is the previous pin) |
+| Pinned commit | `669abe74ebd4307b7bc535cdd2bb907cfc6ad978` |
 | Crate version | 0.7.1001 |
 | Source repository | `https://forge.emrul.dev/Aster/iroh-util.git` |
 
@@ -32,7 +32,7 @@ The fork's own `[patch.crates-io]` pins iroh, iroh-base and iroh-relay to `b010d
 
 **Re-pin 2026-11-24 (`aster-iroh-util-v0.7.1001-p3`, `489f339d`), supersedes the iroh pin above:** the fork's `[patch.crates-io]` and lock name iroh `b0fac795ec` (Aster iroh 1.5.1002, tag `aster-iroh-v1.5.1002`). iroh 1.5.1002 differs from 1.5.1001 only in manifests: iroh now requires the iroh-relay it ships (iroh ledger row `relay-requirement`). No version change; noq unchanged. Aster's `fork_compat` ran the suite on it: 0 failed.
 
-**Re-pin 2026-12-03 (`aster-iroh-util-v0.7.1001-p6`, `c287ae35`), supersedes the pin above:** the fork's `[patch.crates-io]` and lock name iroh `cedd2e0f` (Aster iroh 1.5.1003, tag `aster-iroh-v1.5.1003`) and noq `1c5f80cf` (Aster noq 1.5.1002, tag `aster-noq-v1.5.1002`) — the ring-removal wave (defaults on aws-lc-rs). No version change; no source change. `fork_compat` green on it (no crates.io iroh or noq copies in the lock).
+**Re-pin 2026-12-03 (`aster-iroh-util-v0.7.1001-p7`, `c287ae35`), supersedes the pin above:** the fork's `[patch.crates-io]` and lock name iroh `cedd2e0f` (Aster iroh 1.5.1003, tag `aster-iroh-v1.5.1003`) and noq `1c5f80cf` (Aster noq 1.5.1002, tag `aster-noq-v1.5.1002`) — the ring-removal wave (defaults on aws-lc-rs). No version change; no source change. `fork_compat` green on it (no crates.io iroh or noq copies in the lock).
 
 Bootstrap pin line for source-tree builds (consumers install a versioned Aster SDK release instead and must not copy this):
 
@@ -122,9 +122,9 @@ Update `iroh-fork-manifest.toml` in the Aster repository (the only copy; `[forks
 
 ## History
 
-### iroh 1.5.1003 and noq 1.5.1002 re-pin (2026-12-03), current
+### iroh 1.5.1003 and noq 1.5.1003 re-pin (2026-12-03), current
 
-- **p6** (`c287ae35`): re-pin only, to iroh `cedd2e0f` (1.5.1003) and noq `1c5f80cf` (1.5.1002) — the 2026-12-03 ring-removal wave (defaults on aws-lc-rs). No source change; suite green on the re-pinned stack. Consumer-trial caveat: the tag is suite-qualified, not consumer-trial-qualified (see the iroh fork's 1.5.1003 entry).
+- **p7** (`669abe74`): re-pin only, to iroh `e3d62a07` (1.5.1003-p1) and noq `c61de27d9` (1.5.1003) — the 2026-12-03 ring-removal wave (defaults on aws-lc-rs). No source change; suite green on the re-pinned stack. Consumer-trial caveat: the tag is suite-qualified, not consumer-trial-qualified (see the iroh fork's 1.5.1003 entry).
 
 ### iroh 1.5.1001 and noq 1.5.1001 re-pin (2026-11-24)
 
