@@ -23,8 +23,8 @@ Historical and current tag schemes in this repository:
 |---|---|
 | Upstream base | `v0.7.0` (`1003b74`), the first upstream release with the single-actor `ConnectionPool` (#5, with #12 squashed in) and slot reservation (#18) |
 | Integration branch | `upgrade/iroh-util-v0.7.0` |
-| Tag | `aster-iroh-util-v0.7.1001-p2` (`aster-iroh-util-v0.7.1001-p1` is the previous pin) |
-| Pinned commit | `e83da6f8605adf071a6a846a0d804fb418b606a6` |
+| Tag | `aster-iroh-util-v0.7.1001-p4` (`aster-iroh-util-v0.7.1001-p3` is the previous pin) |
+| Pinned commit | `8f86758ac9165462943a8276837479b3457c90b0` |
 | Crate version | 0.7.1001 |
 | Source repository | `https://forge.emrul.dev/Aster/iroh-util.git` |
 
@@ -120,7 +120,10 @@ Update `iroh-fork-manifest.toml` in the Aster repository (the only copy; `[forks
 
 ## History
 
-### iroh 1.5.1001 and noq 1.5.1001 re-pin (2026-11-24), current
+### iroh 1.5.1003 and noq 1.5.1002 re-pin (2026-12-03), current
+
+- **p4** (`8f86758a`): re-pin only, to iroh `cedd2e0f` (1.5.1003) and noq `1c5f80cf` (1.5.1002) — the 2026-12-03 ring-removal wave (defaults on aws-lc-rs). No source change; suite green on the re-pinned stack.
+### iroh 1.5.1001 and noq 1.5.1001 re-pin (2026-11-24)
 
 | Upstream base | Tag | Pinned commit | Branch |
 |---|---|---|---|
