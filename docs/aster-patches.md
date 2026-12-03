@@ -15,7 +15,7 @@ This repository is Aster's fork of [n0-computer/iroh-util](https://github.com/n0
 Historical and current tag schemes in this repository:
 
 - `aster-iroh-util-v<version>`: `aster-iroh-util-v0.6.1`, `-v0.6.2`, `-v0.6.3`, `-v0.7.1001`.
-- `aster-iroh-util-v<version>-p<n>`, a later commit at the same crate version: `aster-iroh-util-v0.6.3-p1`, `-v0.6.3-p2`, `-v0.6.3-p3`, `-v0.6.3-p4`, `aster-iroh-util-v0.7.1001-p1`, `-p2` (patch-block re-pins with no source change).
+- `aster-iroh-util-v<version>-p<n>`, a later commit at the same crate version: `aster-iroh-util-v0.6.3-p1`, `-v0.6.3-p2`, `-v0.6.3-p3`, `-v0.6.3-p4`, `aster-iroh-util-v0.7.1001-p1` through `-p6` (patch-block re-pins with no source change).
 
 ## Current release
 
@@ -23,7 +23,7 @@ Historical and current tag schemes in this repository:
 |---|---|
 | Upstream base | `v0.7.0` (`1003b74`), the first upstream release with the single-actor `ConnectionPool` (#5, with #12 squashed in) and slot reservation (#18) |
 | Integration branch | `upgrade/iroh-util-v0.7.0` |
-| Tag | `aster-iroh-util-v0.7.1001-p6` (`aster-iroh-util-v0.7.1001-p3` is the previous pin) |
+| Tag | `aster-iroh-util-v0.7.1001-p6` (`aster-iroh-util-v0.7.1001-p5` is the previous pin) |
 | Pinned commit | `c287ae35631cac814999f1d6e815dd576e0142f4` |
 | Crate version | 0.7.1001 |
 | Source repository | `https://forge.emrul.dev/Aster/iroh-util.git` |
@@ -31,6 +31,8 @@ Historical and current tag schemes in this repository:
 The fork's own `[patch.crates-io]` pins iroh, iroh-base and iroh-relay to `b010df8a65` (Aster iroh 1.5.1001, tag `aster-iroh-v1.5.1001`) and noq, noq-udp and noq-proto to `819373faf` (Aster noq 1.5.1001, tag `aster-noq-v1.5.1001`), the stack Aster links it against (`e83da6f8`, the `-p2` re-pin; `f91c1f97`, the `-p1` re-pin, held iroh 1.4.2003 and noq 1.4.1002; `168bc6f` held iroh 1.4.2002 and noq 1.4.1001). The crate resolves netdev 0.47.0 and netwatch and portmapper 0.20.2 from crates.io inside this fork; the Aster netdev patch entry and the bridge patches are Aster-root entries. Upstream 0.7 marks `Options` and the error enums `#[non_exhaustive]` (#16, `85ae65e`): callers build `Options` from `Default` and set fields, as Aster's core does since this release.
 
 **Re-pin 2026-11-24 (`aster-iroh-util-v0.7.1001-p3`, `489f339d`), supersedes the iroh pin above:** the fork's `[patch.crates-io]` and lock name iroh `b0fac795ec` (Aster iroh 1.5.1002, tag `aster-iroh-v1.5.1002`). iroh 1.5.1002 differs from 1.5.1001 only in manifests: iroh now requires the iroh-relay it ships (iroh ledger row `relay-requirement`). No version change; noq unchanged. Aster's `fork_compat` ran the suite on it: 0 failed.
+
+**Re-pin 2026-12-03 (`aster-iroh-util-v0.7.1001-p6`, `c287ae35`), supersedes the pin above:** the fork's `[patch.crates-io]` and lock name iroh `cedd2e0f` (Aster iroh 1.5.1003, tag `aster-iroh-v1.5.1003`) and noq `1c5f80cf` (Aster noq 1.5.1002, tag `aster-noq-v1.5.1002`) — the ring-removal wave (defaults on aws-lc-rs). No version change; no source change. `fork_compat` green on it (no crates.io iroh or noq copies in the lock).
 
 Bootstrap pin line for source-tree builds (consumers install a versioned Aster SDK release instead and must not copy this):
 
@@ -123,6 +125,7 @@ Update `iroh-fork-manifest.toml` in the Aster repository (the only copy; `[forks
 ### iroh 1.5.1003 and noq 1.5.1002 re-pin (2026-12-03), current
 
 - **p6** (`c287ae35`): re-pin only, to iroh `cedd2e0f` (1.5.1003) and noq `1c5f80cf` (1.5.1002) — the 2026-12-03 ring-removal wave (defaults on aws-lc-rs). No source change; suite green on the re-pinned stack. Consumer-trial caveat: the tag is suite-qualified, not consumer-trial-qualified (see the iroh fork's 1.5.1003 entry).
+
 ### iroh 1.5.1001 and noq 1.5.1001 re-pin (2026-11-24)
 
 | Upstream base | Tag | Pinned commit | Branch |
