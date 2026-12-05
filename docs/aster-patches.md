@@ -23,8 +23,8 @@ Historical and current tag schemes in this repository:
 |---|---|
 | Upstream base | `v0.7.0` (`1003b74`), the first upstream release with the single-actor `ConnectionPool` (#5, with #12 squashed in) and slot reservation (#18) |
 | Integration branch | `upgrade/iroh-util-v0.7.0` |
-| Tag | `aster-iroh-util-v0.7.1001-p7` (`aster-iroh-util-v0.7.1001-p5` is the previous pin) |
-| Pinned commit | `669abe74ebd4307b7bc535cdd2bb907cfc6ad978` |
+| Tag | `aster-iroh-util-v0.7.1001-p8` (previous pin `aster-iroh-util-v0.7.1001-p7`) |
+| Pinned commit | `2eaaf95b636d5ba4537a0472f295551e8b5791d3` |
 | Crate version | 0.7.1001 |
 | Source repository | `https://forge.emrul.dev/Aster/iroh-util.git` |
 
@@ -34,10 +34,12 @@ The fork's own `[patch.crates-io]` pins iroh, iroh-base and iroh-relay to `b010d
 
 **Re-pin 2026-12-03 (`aster-iroh-util-v0.7.1001-p7`, `c287ae35`), supersedes the pin above:** the fork's `[patch.crates-io]` and lock name iroh `cedd2e0f` (Aster iroh 1.5.1003, tag `aster-iroh-v1.5.1003`) and noq `1c5f80cf` (Aster noq 1.5.1002, tag `aster-noq-v1.5.1002`) — the ring-removal wave (defaults on aws-lc-rs). No version change; no source change. `fork_compat` green on it (no crates.io iroh or noq copies in the lock).
 
+**Current re-pin (2026-12-05).** The branch updates the patch block and lock for Iroh and Noq. It uses Iroh 1.6.1001 (`354306a447`) and Noq 1.6.1001 (`1f3a09c4a`). The crate version and published source are unchanged. The locked all-features suite passed on macOS 15.5.
+
 Bootstrap pin line for source-tree builds (consumers install a versioned Aster SDK release instead and must not copy this):
 
 ```toml
-iroh-util = { git = "https://forge.emrul.dev/Aster/iroh-util.git", rev = "e83da6f8605adf071a6a846a0d804fb418b606a6" }
+iroh-util = { git = "https://forge.emrul.dev/Aster/iroh-util.git", rev = "2eaaf95b636d5ba4537a0472f295551e8b5791d3" }
 ```
 
 Where this fork lives: iroh-util was a checksum-verified registry bridge until 2026-08-25, when it was promoted to a fork for the connection-pool deadlock (row 24). It first lived at `github.com/aster-rpc/iroh-util`, until the Forgejo org repository existed. It then moved to Forgejo because it was the last fork not there, and the only one whose fetch could be refused by someone else: GitHub rate-limits anonymous git per source address, and when the Forge host crossed that limit the release stopped here, reporting "could not read Username for 'https://github.com'", which reads like a private repository rather than a throttled public one. The Forgejo repository is the same history (same commit ids, same tags), and the Aster publisher (`publish-native-stack.py`) checks out the pinned commit and fails unless `git rev-parse HEAD` matches, so provenance rests on the hash, not the hostname. Forgejo push-mirrors it to `github.com/getaster/iroh-util`, the public copy.
@@ -122,7 +124,11 @@ Update `iroh-fork-manifest.toml` in the Aster repository (the only copy; `[forks
 
 ## History
 
-### iroh 1.5.1003 and noq 1.5.1003 re-pin (2026-12-03), current
+### 0.7.1001-p8 (2026-12-05), current
+
+Re-pin `2eaaf95b63` to the Iroh and Noq 1.6 wave. Only the standalone patch block and lock changed.
+
+### iroh 1.5.1003 and noq 1.5.1003 re-pin (2026-12-03)
 
 - **p7** (`669abe74`): re-pin only, to iroh `e3d62a07` (1.5.1003-p1) and noq `c61de27d9` (1.5.1003) — the 2026-12-03 ring-removal wave (defaults on aws-lc-rs). No source change; suite green on the re-pinned stack. Consumer-trial caveat: the tag is suite-qualified, not consumer-trial-qualified (see the iroh fork's 1.5.1003 entry).
 
