@@ -1268,8 +1268,8 @@ checksum = "791930b43c0d5973160d90a8f3894509f2b273430f5c5c73b668636d0287c5c0"
 
 [[package]]
 name = "iroh"
-version = "1.6.1001"
-source = "git+https://forge.emrul.dev/Aster/iroh.git?rev=354306a447c2c9ffef3928f447ec84790a2ad6d0#354306a447c2c9ffef3928f447ec84790a2ad6d0"
+version = "1.6.1002"
+source = "git+https://forge.emrul.dev/Aster/iroh.git?rev=5cef492d14fc79f52451ea0018f0e28f36ad69c5#5cef492d14fc79f52451ea0018f0e28f36ad69c5"
 dependencies = [
  "backon",
  "blake3",
@@ -1317,8 +1317,8 @@ dependencies = [
 
 [[package]]
 name = "iroh-base"
-version = "1.6.1001"
-source = "git+https://forge.emrul.dev/Aster/iroh.git?rev=354306a447c2c9ffef3928f447ec84790a2ad6d0#354306a447c2c9ffef3928f447ec84790a2ad6d0"
+version = "1.6.1002"
+source = "git+https://forge.emrul.dev/Aster/iroh.git?rev=5cef492d14fc79f52451ea0018f0e28f36ad69c5#5cef492d14fc79f52451ea0018f0e28f36ad69c5"
 dependencies = [
  "curve25519-dalek",
  "data-encoding",
@@ -1336,8 +1336,8 @@ dependencies = [
 
 [[package]]
 name = "iroh-dns"
-version = "1.6.1001"
-source = "git+https://forge.emrul.dev/Aster/iroh.git?rev=354306a447c2c9ffef3928f447ec84790a2ad6d0#354306a447c2c9ffef3928f447ec84790a2ad6d0"
+version = "1.6.1002"
+source = "git+https://forge.emrul.dev/Aster/iroh.git?rev=5cef492d14fc79f52451ea0018f0e28f36ad69c5#5cef492d14fc79f52451ea0018f0e28f36ad69c5"
 dependencies = [
  "arc-swap",
  "cfg_aliases",
@@ -1385,8 +1385,8 @@ dependencies = [
 
 [[package]]
 name = "iroh-relay"
-version = "1.6.1001"
-source = "git+https://forge.emrul.dev/Aster/iroh.git?rev=354306a447c2c9ffef3928f447ec84790a2ad6d0#354306a447c2c9ffef3928f447ec84790a2ad6d0"
+version = "1.6.1002"
+source = "git+https://forge.emrul.dev/Aster/iroh.git?rev=5cef492d14fc79f52451ea0018f0e28f36ad69c5#5cef492d14fc79f52451ea0018f0e28f36ad69c5"
 dependencies = [
  "blake3",
  "bytes",
@@ -1884,8 +1884,8 @@ dependencies = [
 
 [[package]]
 name = "noq"
-version = "1.6.1001"
-source = "git+https://forge.emrul.dev/Aster/noq.git?rev=1f3a09c4aa4c5624829115726089776e73760d0a#1f3a09c4aa4c5624829115726089776e73760d0a"
+version = "1.6.1002"
+source = "git+https://forge.emrul.dev/Aster/noq.git?rev=ce683fc179f59a89103df4ff74fc383ca7f55a23#ce683fc179f59a89103df4ff74fc383ca7f55a23"
 dependencies = [
  "bytes",
  "cfg_aliases",
@@ -1905,8 +1905,8 @@ dependencies = [
 
 [[package]]
 name = "noq-proto"
-version = "1.6.1001"
-source = "git+https://forge.emrul.dev/Aster/noq.git?rev=1f3a09c4aa4c5624829115726089776e73760d0a#1f3a09c4aa4c5624829115726089776e73760d0a"
+version = "1.6.1002"
+source = "git+https://forge.emrul.dev/Aster/noq.git?rev=ce683fc179f59a89103df4ff74fc383ca7f55a23#ce683fc179f59a89103df4ff74fc383ca7f55a23"
 dependencies = [
  "aes-gcm",
  "aws-lc-rs",
@@ -1930,8 +1930,8 @@ dependencies = [
 
 [[package]]
 name = "noq-udp"
-version = "1.6.1001"
-source = "git+https://forge.emrul.dev/Aster/noq.git?rev=1f3a09c4aa4c5624829115726089776e73760d0a#1f3a09c4aa4c5624829115726089776e73760d0a"
+version = "1.6.1002"
+source = "git+https://forge.emrul.dev/Aster/noq.git?rev=ce683fc179f59a89103df4ff74fc383ca7f55a23#ce683fc179f59a89103df4ff74fc383ca7f55a23"
 dependencies = [
  "cfg_aliases",
  "libc",
