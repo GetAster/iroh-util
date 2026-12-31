@@ -48,6 +48,6 @@ pre-release-hook = ["git", "cliff", "--unreleased", "--tag", "v{{version}}", "--
 iroh = { git = "https://forge.emrul.dev/Aster/iroh.git", rev = "e0ee9db02fa8ba3e88f681d518df744612b2ebd4" }
 iroh-base = { git = "https://forge.emrul.dev/Aster/iroh.git", rev = "e0ee9db02fa8ba3e88f681d518df744612b2ebd4" }
 iroh-relay = { git = "https://forge.emrul.dev/Aster/iroh.git", rev = "e0ee9db02fa8ba3e88f681d518df744612b2ebd4" }
-noq = { git = "https://forge.emrul.dev/Aster/noq.git", rev = "71a6469cde3a66c83efedb1be2b0923bc4fd437a" }
-noq-udp = { git = "https://forge.emrul.dev/Aster/noq.git", rev = "71a6469cde3a66c83efedb1be2b0923bc4fd437a" }
-noq-proto = { git = "https://forge.emrul.dev/Aster/noq.git", rev = "71a6469cde3a66c83efedb1be2b0923bc4fd437a" }
+noq = { git = "https://forge.emrul.dev/Aster/noq.git", rev = "cc9635298090a6659ab72b9feb5a0d8cebee8abf" }
+noq-udp = { git = "https://forge.emrul.dev/Aster/noq.git", rev = "cc9635298090a6659ab72b9feb5a0d8cebee8abf" }
+noq-proto = { git = "https://forge.emrul.dev/Aster/noq.git", rev = "cc9635298090a6659ab72b9feb5a0d8cebee8abf" }

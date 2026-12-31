@@ -1782,8 +1782,8 @@ dependencies = [
 
 [[package]]
 name = "noq"
-version = "1.7.1003"
-source = "git+https://forge.emrul.dev/Aster/noq.git?rev=71a6469cde3a66c83efedb1be2b0923bc4fd437a#71a6469cde3a66c83efedb1be2b0923bc4fd437a"
+version = "1.7.1004"
+source = "git+https://forge.emrul.dev/Aster/noq.git?rev=cc9635298090a6659ab72b9feb5a0d8cebee8abf#cc9635298090a6659ab72b9feb5a0d8cebee8abf"
 dependencies = [
  "bytes",
  "cfg_aliases",
@@ -1803,8 +1803,8 @@ dependencies = [
 
 [[package]]
 name = "noq-proto"
-version = "1.7.1003"
-source = "git+https://forge.emrul.dev/Aster/noq.git?rev=71a6469cde3a66c83efedb1be2b0923bc4fd437a#71a6469cde3a66c83efedb1be2b0923bc4fd437a"
+version = "1.7.1004"
+source = "git+https://forge.emrul.dev/Aster/noq.git?rev=cc9635298090a6659ab72b9feb5a0d8cebee8abf#cc9635298090a6659ab72b9feb5a0d8cebee8abf"
 dependencies = [
  "aws-lc-rs",
  "bytes",
@@ -1827,8 +1827,8 @@ dependencies = [
 
 [[package]]
 name = "noq-udp"
-version = "1.7.1003"
-source = "git+https://forge.emrul.dev/Aster/noq.git?rev=71a6469cde3a66c83efedb1be2b0923bc4fd437a#71a6469cde3a66c83efedb1be2b0923bc4fd437a"
+version = "1.7.1004"
+source = "git+https://forge.emrul.dev/Aster/noq.git?rev=cc9635298090a6659ab72b9feb5a0d8cebee8abf#cc9635298090a6659ab72b9feb5a0d8cebee8abf"
 dependencies = [
  "cfg_aliases",
  "libc",
