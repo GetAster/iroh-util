@@ -23,8 +23,8 @@ Historical and current tag schemes in this repository:
 |---|---|
 | Upstream base | `v0.7.0` (`1003b74`), the first upstream release with the single-actor `ConnectionPool` (#5, with #12 squashed in) and slot reservation (#18) |
 | Integration branch | `upgrade/iroh-util-v0.7.0` |
-| Tag | `aster-iroh-util-v0.7.1001-p12` (previous pin `aster-iroh-util-v0.7.1001-p11`) |
-| Pinned commit | `3fe52ea0147bc15f5b400eece179f27a297fe71d` |
+| Tag | `aster-iroh-util-v0.7.1001-p13` (previous pin `aster-iroh-util-v0.7.1001-p12`) |
+| Pinned commit | `6f66f4d02bb4f13e8de1762d0c984fbea31ea468` |
 | Crate version | 0.7.1001 |
 | Source repository | `https://forge.emrul.dev/Aster/iroh-util.git` |
 
@@ -42,12 +42,14 @@ The fork's own `[patch.crates-io]` pins iroh, iroh-base and iroh-relay to `b010d
 
 **Re-pin 2026-12-14 (`aster-iroh-util-v0.7.1001-p11`, `0e701b4f71`), supersedes the pin above:** the branch updates the patch block and lock for the Noq 1.7.1002 release. It uses Iroh 1.7.1001-p1 (`74f41d088a`) and Noq 1.7.1002 (`7f499557a`). The crate version and published source are unchanged. The locked all-features suite passed (`cargo test --locked --all-features`: 29 passed, 0 failed).
 
-**Current re-pin (2026-12-15, `aster-iroh-util-v0.7.1001-p12`, `3fe52ea014`).** The branch updates the patch block and lock for the Noq 1.7.1003 release. It uses Iroh 1.7.1001-p2 (`e0ee9db02f`) and Noq 1.7.1003 (`71a6469cd`). The crate version and published source are unchanged. The locked all-features suite passed (`cargo test --locked --all-features`: `cargo test --locked --all-features`: 29 passed, 0 failed).
+**Re-pin 2026-12-15 (`aster-iroh-util-v0.7.1001-p12`, `3fe52ea014`), supersedes the pin above:** the branch updates the patch block and lock for the Noq 1.7.1003 release. It uses Iroh 1.7.1001-p2 (`e0ee9db02f`) and Noq 1.7.1003 (`71a6469cd`). The crate version and published source are unchanged. The locked all-features suite passed (`cargo test --locked --all-features`: `cargo test --locked --all-features`: 29 passed, 0 failed).
+
+**Current re-pin (2027-01-01, `aster-iroh-util-v0.7.1001-p13`, `6f66f4d02b`).** The branch updates the patch block and lock for the Noq 1.7.1004 release. It uses Iroh 1.7.1002-p1 (`1f965b7fef`) and Noq 1.7.1004 (`cc9635298`). The crate version and published source are unchanged. The suite passed (`cargo test --locked --all-features`: 29 passed, 0 failed).
 
 Bootstrap pin line for source-tree builds (consumers install a versioned Aster SDK release instead and must not copy this):
 
 ```toml
-iroh-util = { git = "https://forge.emrul.dev/Aster/iroh-util.git", rev = "3fe52ea0147bc15f5b400eece179f27a297fe71d" }
+iroh-util = { git = "https://forge.emrul.dev/Aster/iroh-util.git", rev = "6f66f4d02bb4f13e8de1762d0c984fbea31ea468" }
 ```
 
 Where this fork lives: iroh-util was a checksum-verified registry bridge until 2026-08-25, when it was promoted to a fork for the connection-pool deadlock (row 24). It first lived at `github.com/aster-rpc/iroh-util`, until the Forgejo org repository existed. It then moved to Forgejo because it was the last fork not there, and the only one whose fetch could be refused by someone else: GitHub rate-limits anonymous git per source address, and when the Forge host crossed that limit the release stopped here, reporting "could not read Username for 'https://github.com'", which reads like a private repository rather than a throttled public one. The Forgejo repository is the same history (same commit ids, same tags), and the Aster publisher (`publish-native-stack.py`) checks out the pinned commit and fails unless `git rev-parse HEAD` matches, so provenance rests on the hash, not the hostname. Forgejo push-mirrors it to `github.com/getaster/iroh-util`, the public copy.
@@ -132,7 +134,11 @@ Update `iroh-fork-manifest.toml` in the Aster repository (the only copy; `[forks
 
 ## History
 
-### 0.7.1001-p12 (2026-12-15), current
+### 0.7.1001-p13 (2027-01-01), current
+
+Re-pin `6f66f4d02b` to Iroh 1.7.1002-p1 (`1f965b7fef`) and Noq 1.7.1004 (`cc9635298`). Noq 1.7.1004 marks the connection application-limited for all of PROBE_RTT and grows a stream's receive window while the stream is read; Iroh 1.7.1002 logs where refused connections come from. Only the standalone patch block and lock changed. The suite passed (`cargo test --locked --all-features`: 29 passed, 0 failed). Consumer trial: Aster's CI passed on Linux, macOS and Windows with this commit.
+
+### 0.7.1001-p12 (2026-12-15)
 
 Re-pin `3fe52ea014` to Iroh 1.7.1001-p2 (`e0ee9db02f`) and Noq 1.7.1003 (`71a6469cd`), which carries two BBRv3 fixes (the application-limited marker is renewed after an ACK; the model updates once per complete ACK sample). Only the standalone patch block and lock changed. The locked all-features suite passed (`cargo test --locked --all-features`: 29 passed, 0 failed).
 
